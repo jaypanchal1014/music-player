@@ -1,5 +1,5 @@
-/// A Calculator.
-class Calculator {
-  /// Returns [value] plus 1.
-  int addOne(int value) => value + 1;
-}
+library flutter_music_player;
+
+export 'src/music_player.dart';
+export 'src/music_manager.dart';
+export 'src/music_item.dart';
