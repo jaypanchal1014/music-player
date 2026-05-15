@@ -8,7 +8,7 @@ environment:
   flutter: ">=1.17.0"
 
 dependencies:
-  audio_manager: ^0.8.2
+ 
   flutter:
     sdk: flutter
   just_audio: ^0.10.5
